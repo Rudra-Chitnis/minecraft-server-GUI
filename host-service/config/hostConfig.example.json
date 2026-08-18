@@ -1,0 +1,7 @@
+{
+  "minecraftPath": "C:\\Path\\To\\minecraft-server",
+  "javaPath": null,
+  "javaVersion": 21,
+  "minimumMemory": "10G",
+  "maximumMemory": "12G"
+}

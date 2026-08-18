@@ -1,0 +1,2 @@
+@echo off
+echo %MINECRAFT_GIT_PASSPHRASE%
